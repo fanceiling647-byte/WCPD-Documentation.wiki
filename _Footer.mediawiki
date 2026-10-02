@@ -1,0 +1,25 @@
+<div class="solarix-footer-container">
+    <div class="footer-col footer-brand">
+        <h3>Solarix Foundation</h3>
+        <p>Advanced Orbital & Research Network Infrastructure. Securing data across systems.</p>
+    </div>
+    
+    <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+            <li><a href="/wiki/Main_Page">Main Portal</a></li>
+            <li><a href="/wiki/Special:RecentChanges">Recent Updates</a></li>
+            <li><a href="/wiki/Help:Contents">Documentation</a></li>
+        </ul>
+    </div>
+    
+    <div class="footer-col">
+        <h4>System Status</h4>
+        <p class="status-indicator"><span class="status-dot"></span> Operational (v1.024-C)</p>
+        <p style="margin-top: 8px; font-size: 12px;">All core sub-quadrants synchronized.</p>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2026 Solarix Foundation. All rights reserved. Powered by MediaWiki.</p>
+    </div>
+</div>
